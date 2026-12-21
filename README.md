@@ -1,7 +1,7 @@
 # Employee Payroll Management System
 
 ## Internship Details
-- **Intern Name:** Harisha A
+- **Intern Name:** HARISHA A
 - **Intern ID:** CIS721
 - **Internship Duration:** 4 Weeks
 - **Project Name:** Employee Payroll Management System
